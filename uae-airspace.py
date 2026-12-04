@@ -6,7 +6,7 @@ import pydeck as pdk
 import requests
 import streamlit as st
 
-UAE_AIRPORTS = {
+uae-airspace = {
     "DXB": {"name": "Dubai International", "icao": "OMDB", "emirate": "Dubai", "lat": 25.2528, "lon": 55.3644},
     "AUH": {"name": "Zayed International", "icao": "OMAA", "emirate": "Abu Dhabi", "lat": 24.4331, "lon": 54.6511},
     "SHJ": {"name": "Sharjah International", "icao": "OMSJ", "emirate": "Sharjah", "lat": 25.3286, "lon": 55.5172},
